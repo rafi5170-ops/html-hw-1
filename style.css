@@ -1,0 +1,54 @@
+.first{
+    color: rgb(255, 0, 0);
+    background-color: black;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 1cm;
+    padding-bottom: .5cm;
+    padding-top: .5cm;
+}
+.article{
+    color: chocolate;
+    text-align: justify;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif'Courier New', Courier, monospace; 
+    font-style: oblique;
+}
+.regards{
+    color: blueviolet;
+}
+.inline-img{
+    display: inline-block;
+}
+.image1{
+    padding: 10px;
+    background-color: rgb(177, 0, 153);
+    display: flex;
+    justify-content: center;
+}
+.image1 img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.SUV{
+    text-align: center;
+    color: red;
+}
+.M5{
+    text-align: center;
+    color: red;
+}
+.image2{
+    padding: 10px;
+    background-color: rgb(180, 164, 255);
+    text-align: center;
+}
+.last{
+    color: rgb(255, 0, 0);
+    background-color: black;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 1cm;
+    padding-bottom: .5cm;
+    padding-top: .5cm;
+}
